@@ -1,0 +1,9 @@
+.DS_Store
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+Tools/out/
+
+# Staging copies made only for App Store Connect uploads (same files as Screenshots2/6.x/)
+Marketing/Screenshots2/upload/
